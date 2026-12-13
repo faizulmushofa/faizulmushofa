@@ -78,7 +78,7 @@
 
 <td width="50%" align="center" valign="top">
 
-<p><b>Milestone</b>: <img src="https://progress-bar.xyz/20/" alt="20%" valign="middle" /></p>
+<p><b>Milestone</b>: <img src="https://progress-bar.xyz/20/" alt="80%" valign="middle" /></p>
 
 <a href="https://github.com/faizulmushofa/mamori-app">
   <img 
