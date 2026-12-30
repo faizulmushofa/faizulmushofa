@@ -218,14 +218,14 @@ Hands-on public laboratories documenting protocols, hardware, and web engineerin
 
 <a href="https://github.com/faizulmushofa">
   <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=faizulmushofa&layout=compact&bg_color=ffffff&title_color=0f172a&text_color=475569&border_color=cbd5e1" 
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=faizulmushofa&theme=default" 
     alt="Top Languages"
   />
 </a>
 &nbsp;
 <a href="https://github.com/faizulmushofa">
   <img 
-    src="https://github-readme-stats.vercel.app/api?username=faizulmushofa&show_icons=true&bg_color=ffffff&title_color=0f172a&icon_color=0284c7&text_color=475569&border_color=cbd5e1" 
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=faizulmushofa&theme=default" 
     alt="Faizul GitHub Stats"
   />
 </a>
