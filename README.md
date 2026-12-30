@@ -78,12 +78,12 @@
 
 <td width="50%" align="center" valign="top">
 
-<p><b>Milestone</b>: <img src="https://progress-bar.xyz/100/" alt="100%" valign="middle" /></p>
+<p><b>Milestone</b>: <img src="https://progress-bar.xyz/70/" alt="70%" valign="middle" /></p>
 
-<a href="https://github.com/faizulmushofa/mamori-app">
+<a href="https://github.com/faizulmushofa/JagaSaku">
   <img 
-    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=mamori-app&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
-    alt="mamori-app" 
+    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=JagaSaku&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
+    alt="JagaSaku" 
   />
 </a>
 
@@ -149,6 +149,24 @@
   <img 
     src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=atlas-launcher&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
     alt="atlas-launcher" 
+  />
+</a>
+
+</td>
+
+</tr>
+<tr>
+
+<td colspan="2" align="center" valign="top">
+
+<br>
+
+<p><b>Status</b>: <img src="https://progress-bar.xyz/100/" alt="100%" valign="middle" /></p>
+
+<a href="https://github.com/faizulmushofa/mamori-app">
+  <img 
+    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=mamori-app&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
+    alt="mamori-app" 
   />
 </a>
 
