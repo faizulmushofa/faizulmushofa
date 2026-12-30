@@ -63,29 +63,23 @@
 <table width="100%">
 <tr>
 
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 
 <p><b>Milestone</b>: <img src="https://progress-bar.xyz/40/" alt="40%" valign="middle" /></p>
 
-<a href="https://github.com/faizulmushofa/spring-boot-leaderboard">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=spring-boot-leaderboard&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
-    alt="spring-boot-leaderboard" 
-  />
-</a>
+<h4><a href="https://github.com/faizulmushofa/spring-boot-leaderboard">spring-boot-leaderboard</a></h4>
+<p>High-performance real-time gaming leaderboard system built with Spring Boot Reactive.</p>
+<p><code>Java</code></p>
 
 </td>
 
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 
 <p><b>Milestone</b>: <img src="https://progress-bar.xyz/70/" alt="70%" valign="middle" /></p>
 
-<a href="https://github.com/faizulmushofa/JagaSaku">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=JagaSaku&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
-    alt="JagaSaku" 
-  />
-</a>
+<h4><a href="https://github.com/faizulmushofa/JagaSaku">JagaSaku</a></h4>
+<p>Your Personal AI Financial Guardian — Android-first personal finance app with AI chat, envelope budgeting, and Supabase-ready schema.</p>
+<p><code>TypeScript</code></p>
 
 </td>
 
@@ -99,58 +93,46 @@
 <table width="100%">
 <tr>
 
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 
 <p><b>Status</b>: <img src="https://progress-bar.xyz/100/" alt="100%" valign="middle" /></p>
 
-<a href="https://github.com/faizulmushofa/vps-personal-BE">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=vps-personal-BE&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
-    alt="vps-personal-BE" 
-  />
-</a>
+<h4><a href="https://github.com/faizulmushofa/vps-personal-BE">vps-personal-BE</a></h4>
+<p>Cloud storage pribadi reaktif berkinerja tinggi berbasis Spring Boot WebFlux &amp; gRPC dengan chunked streaming, JWT, file sharing, dan ringkasan dokumen via Google Gemini AI.</p>
+<p><code>Java</code></p>
 
 </td>
 
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 
 <p><b>Status</b>: <img src="https://progress-bar.xyz/100/" alt="100%" valign="middle" /></p>
 
-<a href="https://github.com/faizulmushofa/isekai-skill-engine-backend">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=isekai-skill-engine-backend&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
-    alt="isekai-skill-engine-backend" 
-  />
-</a>
+<h4><a href="https://github.com/faizulmushofa/isekai-skill-engine-backend">isekai-skill-engine-backend</a></h4>
+<p>Engine pemrosesan bukti pembelajaran berbasis event-driven untuk mengkonversi aktivitas Git menjadi input data AI.</p>
+<p><code>TypeScript</code></p>
 
 </td>
 
 </tr>
 <tr>
 
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 
 <p><b>Status</b>: <img src="https://progress-bar.xyz/100/" alt="100%" valign="middle" /></p>
 
-<a href="https://github.com/faizulmushofa/kamus-fx">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=kamus-fx&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
-    alt="kamus-fx" 
-  />
-</a>
+<h4><a href="https://github.com/faizulmushofa/kamus-fx">kamus-fx</a></h4>
+<p>Aplikasi kamus desktop JavaFX–SQLite untuk translasi Indonesia–Inggris berbasis HashMap dan arsitektur MVC dengan MiniContainer DI.</p>
+<p><code>Java</code></p>
 
 </td>
 
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 
 <p><b>Status</b>: <img src="https://progress-bar.xyz/100/" alt="100%" valign="middle" /></p>
 
-<a href="https://github.com/faizulmushofa/atlas-launcher">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=atlas-launcher&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
-    alt="atlas-launcher" 
-  />
-</a>
+<h4><a href="https://github.com/faizulmushofa/atlas-launcher">atlas-launcher</a></h4>
+<p>Aplikasi launcher lintas platform untuk mencari dan membuka file, aplikasi, serta perintah secara cepat seperti Spotlight.</p>
+<p><code>C</code></p>
 
 </td>
 
@@ -159,16 +141,11 @@
 
 <td colspan="2" align="center" valign="top">
 
-<br>
-
 <p><b>Status</b>: <img src="https://progress-bar.xyz/100/" alt="100%" valign="middle" /></p>
 
-<a href="https://github.com/faizulmushofa/mamori-app">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=mamori-app&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
-    alt="mamori-app" 
-  />
-</a>
+<h4><a href="https://github.com/faizulmushofa/mamori-app">mamori-app</a></h4>
+<p>MAMORI (Mahasiswa Monitor Risiko) — aplikasi pelaporan dan pemantauan fasilitas kampus berbasis lokasi dengan alat kesiapsiagaan bencana.</p>
+<p><code>TypeScript</code></p>
 
 </td>
 
@@ -184,25 +161,17 @@ Hands-on public laboratories documenting protocols, hardware, and web engineerin
 <table width="100%">
 <tr>
 
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/faizulmushofa/native-backend">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=native-backend&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
-    alt="native-backend" 
-  />
-</a>
+<h4><a href="https://github.com/faizulmushofa/native-backend">native-backend</a></h4>
+<p>Personal playground for exploring native backend concepts and protocol implementations across multiple runtimes without framework magic.</p>
 
 </td>
 
-<td width="50%" align="center" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/faizulmushofa/iot-basics">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=iot-basics&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
-    alt="iot-basics" 
-  />
-</a>
+<h4><a href="https://github.com/faizulmushofa/iot-basics">iot-basics</a></h4>
+<p>Documenting journey, experiments, and foundational projects in learning Internet of Things (IoT) at University of Muhammadiyah Malang.</p>
 
 </td>
 
@@ -211,14 +180,9 @@ Hands-on public laboratories documenting protocols, hardware, and web engineerin
 
 <td colspan="2" align="center" valign="top">
 
-<br>
-
-<a href="https://github.com/faizulmushofa/web-programing-practicum">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/pin/?username=faizulmushofa&repo=web-programing-practicum&bg_color=ffffff&border_color=cbd5e1&title_color=0f172a&icon_color=0284c7&text_color=475569" 
-    alt="web-programing-practicum" 
-  />
-</a>
+<h4><a href="https://github.com/faizulmushofa/web-programing-practicum">web-programing-practicum</a></h4>
+<p>Repository for Web Programming practicum assignments and projects, 5th Semester at University of Muhammadiyah Malang.</p>
+<p><code>PHP</code></p>
 
 </td>
 
